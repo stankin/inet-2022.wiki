@@ -1,1 +1,0 @@
-Mardonov Mexriddin ИДМ 22-04
