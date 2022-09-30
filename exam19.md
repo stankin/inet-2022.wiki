@@ -3,9 +3,9 @@
 
 **2. Современные фреймворки и их применение для разработки веб-приложений.**
 
-[◀️](https://github.com/stankin/inet-2022/wiki/exam03 "Предыдущий реферат (03)")
+[◀️](https://github.com/stankin/inet-2022/wiki/exam18 "Предыдущий реферат (18)")
 Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры
-[▶️](https://github.com/stankin/inet-2022/wiki/exam05 "Следующий реферат (05)")
+[▶️](https://github.com/stankin/inet-2022/wiki/exam20 "Следующий реферат (20)")
 
 Выполнили: Козмин Вадим ИДМ-22-02
 
