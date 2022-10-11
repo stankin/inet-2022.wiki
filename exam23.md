@@ -3,9 +3,9 @@
 
 **2. Применение методологии и инструментов DevOps в веб-разработке.**
 
-[◀️](https://github.com/stankin/inet-2022/wiki/exam03 "Предыдущий реферат (03)")
+[◀️](https://github.com/stankin/inet-2022/wiki/exam22 "Предыдущий реферат (22)")
 Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры
-[▶️](https://github.com/stankin/inet-2022/wiki/exam05 "Следующий реферат (05)")
+[▶️](https://github.com/stankin/inet-2022/wiki/exam24 "Следующий реферат (24)")
 
 Выполнили: Уколов Александр ИДМ-22-02, Помазан Наталья ИДМ-22-01
 
