@@ -3,7 +3,7 @@
 
 **2. Виды интерфейсов, используемых в веб-программировании.**
 
-[◀️](https://github.com/stankin/inet-2022/wiki/exam16" Предыдущий реферат (16)")
+[◀️](https://github.com/stankin/inet-2022/wiki/exam16 " Предыдущий реферат (16)")
 Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры
 [▶️](https://github.com/stankin/inet-2022/wiki/exam18 "Следующий реферат (18)")
 
