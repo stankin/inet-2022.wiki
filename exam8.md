@@ -3,6 +3,7 @@
 
 2. Технологии асинхронного обмена данными в среде браузера.
 
+[◀️](https://github.com/stankin/inet-2022/wiki/exam8) Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры [▶️](https://github.com/stankin/inet-2022/wiki/exam8)
 
 Выполнили: Желнов А. С. ИДМ-22-07
 
