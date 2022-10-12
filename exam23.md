@@ -182,6 +182,6 @@ Microsoft и консалтинговая компания Sogeti провели
 4. Руководящий документ. Автоматизированные системы. Защита от несанкционированного доступа к информации. Классификация автоматизированных систем и требования по защите информации. М.: Гостехкомиссия России, 1992. 22с.
 5. [💻 Что такое SSL-сертификат – определение и описание](https://www.kaspersky.ru/resource-center/definitions/what-is-a-ssl-certificate)
 6. [💻 Руководство разработчика по безопасности. Обзор протокола TLS](https://docs.oracle.com/en/java/javase/15/security/transport-layer-security-tls-protocol-overview.html#GUID-A52F6A0F-5930-4E13-BF3F-F1D82555ABB6)
-7. [💻 Что такое электронная подпись (ЭЦП)?](https://ca.kontur.ru/articles/elektronnaya-cifrovaya-podpis)
+7. [💻 Что такое электронная подпись (ЭП)?](https://ca.kontur.ru/articles/elektronnaya-cifrovaya-podpis)
 8. [💻 DevOps: как крупному бизнесу повысить эффективность разработки ИТ-продуктов](https://omni.korusconsulting.ru/blog/devops-kak-krupnomu-biznesu-povysit-effektivnost-razrabotki-it-produktov/#tag-3)
 9. [💬 Основы методологии DevOps](https://proglib.io/p/osnovy-metodologii-devops-2021-02-20)
