@@ -10,7 +10,7 @@
 
 ИСТОЧНИКИ
 
-[📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam22)
-[📃 Научно-популярная или техническая статья (Википедия...)](https://github.com/stankin/inet-2022/wiki/exam22)
-[🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam22)
-[💻 Веб-приложение](https://github.com/stankin/inet-2022/wiki/exam22)
+[📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam8)
+[📃 Научно-популярная или техническая статья (Википедия...)](https://github.com/stankin/inet-2022/wiki/exam8)
+[🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam8)
+[💻 Веб-приложение](https://github.com/stankin/inet-2022/wiki/exam8)
