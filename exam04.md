@@ -3,7 +3,7 @@
 
 **2. Язык разметки HTML. Блочные и строчные элементы. Создание и управление стилями**
 
-[◀️](https://github.com/stankin/inet-2022/wiki/exam03 "Предыдущий реферат (03)")
+[◀️](https://github.com/stankin/inet-2022/wiki/exa m03 "Предыдущий реферат (03)")
 Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры
 [▶️](https://github.com/stankin/inet-2022/wiki/exam05 "Следующий реферат (05)")
 
@@ -86,9 +86,9 @@ background-color:palegreen;
 **ИСТОЧНИКИ**
 1. [📑 Лекции по дисциплине "Интернет-технологии"](https://edu.stankin.ru/pluginfile.php/252492/mod_resource/content/1/%D0%92%D1%81%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.pdf)
 2. [💬 HTML для начинающих](https://habr.com/ru/company/vdsina/blog/500190/?ysclid=la2ls6l33977683788)
-3.[📑 Блочные элементы"](https://developer.mozilla.org/ru/docs/Web/HTML/Block-level_elements) 
-4.[📑 Строчные элементы](https://developer.mozilla.org/ru/docs/Web/HTML/Inline_elements) 
-5.[📃 HTML Стили](https://www.wm-school.ru/html/html_styles.html?ysclid=la2o2puos4618466323) 
+3. [📑 Блочные элементы"](https://developer.mozilla.org/ru/docs/Web/HTML/Block-level_elements) 
+4. [📑 Строчные элементы](https://developer.mozilla.org/ru/docs/Web/HTML/Inline_elements) 
+5. [📃 HTML Стили](https://www.wm-school.ru/html/html_styles.html?ysclid=la2o2puos4618466323) 
 
 **ИСТОЧНИКИ**
 1. [📑 Учебный материал (лекция, практикум...) или стандарт]()
