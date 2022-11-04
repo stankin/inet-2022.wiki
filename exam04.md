@@ -71,7 +71,6 @@ color: red;
 * Внутренняя таблица стилей — определение правил таблицы стилей с использованием тега &lt;style&gt;, который обычно располагается в разделе &lt;head&gt; HTML-документа.
 
 ***Пример:***
-
 <code> &lt;style type="text/css"&gt;
 body {
 background-color:palegreen;
