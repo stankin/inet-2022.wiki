@@ -3,7 +3,7 @@
 
 **2. Язык разметки HTML. Блочные и строчные элементы. Создание и управление стилями**
 
-[◀️](https://github.com/stankin/inet-2022/wiki/exa m03 "Предыдущий реферат (03)")
+[◀️](https://github.com/stankin/inet-2022/wiki/exam03 "Предыдущий реферат (03)")
 Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры
 [▶️](https://github.com/stankin/inet-2022/wiki/exam05 "Следующий реферат (05)")
 
