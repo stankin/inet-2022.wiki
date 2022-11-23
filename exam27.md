@@ -93,6 +93,8 @@
 
 [📃 Википедия. Статья "Виртуализация"](https://ru.wikipedia.org/wiki/Виртуализация)
 
+[💬 Habr. Статья "Анализ современных технологий виртуализации"](https://habr.com/ru/company/southbridge/blog/212985/)
+
 [📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam19)
 [📃 Научно-популярная или техническая статья (Википедия...)](https://github.com/stankin/inet-2022/wiki/exam19)
 [🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam19)
