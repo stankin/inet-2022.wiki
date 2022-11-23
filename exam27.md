@@ -158,6 +158,8 @@
 
 [📃 Википедия. Статья "Виртуализация"](https://ru.wikipedia.org/wiki/Виртуализация)
 
+[📃 Rubytech. Статья "Технологии виртуализации"](https://rubytech.ru/products/it-infrastruktura/infrastruktura-chastnogo-oblaka/tekhnologii-virtualizatsii/)
+
 [💬 Habr. Статья "Анализ современных технологий виртуализации"](https://habr.com/ru/company/southbridge/blog/212985/)
 
 [📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam19)
