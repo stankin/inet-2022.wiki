@@ -68,7 +68,7 @@
 
 ИСТОЧНИКИ
 
-[📃 Википедия](https://ru.wikipedia.org/wiki/Виртуализация)
+[📃 Википедия. Статья "Виртуализация"](https://ru.wikipedia.org/wiki/Виртуализация)
 
 [📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam19)
 [📃 Научно-популярная или техническая статья (Википедия...)](https://github.com/stankin/inet-2022/wiki/exam19)
