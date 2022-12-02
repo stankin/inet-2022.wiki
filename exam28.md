@@ -99,4 +99,4 @@
 5. [Семь шагов к непрерывности бизнеса](https://habr.com/ru/company/softline/blog/261053/)
 6. [Непрерывность бизнеса на малых предприятиях](https://www.it-lite.ru/blog/it-autsorsing/avariynoe-vosstanovlenie-i-nepreryvnost-biznesa-malykh-predpriyatiy/)
 7. [Управление рисками в проекте: как найти и оценить, как составить план защиты от них](https://skillbox.ru/media/management/upravlenie-riskami-v-proekte-kak-nayti-i-otsenit-ikh-i-kak-sostavit-plan-zashchity/)
-8. [](https://timeweb.com/ru/community/articles/verstka-sayta-instrukciya-dlya-nachinayushchih)
+8. [Верстка сайта: инструкция для начинающих](https://timeweb.com/ru/community/articles/verstka-sayta-instrukciya-dlya-nachinayushchih)
