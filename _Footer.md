@@ -11,5 +11,6 @@ _Принцип асинхронного обмена данными_
 ИСТОЧНИКИ
 
 https://e-learning.bmstu.ru/iu6/pluginfile.php/3433/mod_resource/content/9/Тема%202.4.pdf
+
 https://www.youtube.com/watch?v=ybKQv6qCpcw
 
