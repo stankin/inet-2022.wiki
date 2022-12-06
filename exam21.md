@@ -64,6 +64,6 @@ _**Scrum**_ — гибкая методология семейства Agile, н
 * Ниша, для которой разрабатывает продукт, подвержена постоянным изменениям.
 
 ### **ИСТОЧНИКИ**
-1. [📑 Энциклопедия «Техника». — М.: Росмэн.2006](https://github.com)
-2. [📃 Научно-популярная или техническая статья](http://bezprovodoff.com/seti/informaciya/kakie-byvayut-besprovodnye-seti.html)
-3. [💬 Автоматизация тестирования по методологии Scrum. - Хабр](https://habr.com/ru/company/simbirsoft/blog/317916/)
+1. [📑 Энциклопедия «Техника». — М.: Росмэн, 2006.](http://www.terminy.info/technics-and-techology/technology-encyclopaedia/)
+2. [📃 Какие бывают беспроводные сети. - Текст: электронный // Bezprovodoff: сайт. – Раздел сайта "Беспроводные сети"](http://bezprovodoff.com/seti/informaciya/kakie-byvayut-besprovodnye-seti.html)
+3. [💬 Автоматизация тестирования по методологии Scrum / Хабр: сайт. - 2016](https://habr.com/ru/company/simbirsoft/blog/317916/)
