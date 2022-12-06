@@ -91,6 +91,8 @@ _Интернет провайдер_ — это организация, пре�
 6. [📃 Статья "Интернет: Официальное определение термина"](https://medium.com/bazanov-org/интернет-официальное-определение-термина-e8374398892)
 7. [📑 Кульгин М. Технологии корпоративных сетей. Энциклопедия.](https://studfile.net/preview/8864966/)  
 8. [📃 Web Browser History](https://web.archive.org/web/20110120213137/http://www.livinginternet.com/w/wi_browse.htm) 
+
+
 **ИСТОЧНИКИ**
 
 1. [📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam23)
