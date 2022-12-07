@@ -182,6 +182,12 @@ cначала разрабатывается модель предметной �
 
 ИСТОЧНИКИ
 
+1. [📃 Модели развертывания облачных вычислений](https://studopedia.ru/23_15399_modeli-razvertivaniya-oblachnih-vichisleniy.html)
+2. [💬 TDDx2, BDD, DDD, FDD, MDD и PDD, или все, что вы хотите узнать о Driven Development](https://habr.com/ru/post/459620/) 
+3. [💬 Введение в программирование через поведение (BDD)](https://habr.com/ru/post/216923/)
+
+ИСТОЧНИКИ
+
 1. [📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam14)
 2. [📃 Научно-популярная или техническая статья (Википедия...)](https://github.com/stankin/inet-2022/wiki/exam14)
 3. [🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam14)
