@@ -68,6 +68,6 @@ Samsung Internet — 2,51%.
 ## 2. ...
 
 ИСТОЧНИКИ:
-[wikipedia](https://ru.wikipedia.org/wiki/DNS)
-[selectel](https://selectel.ru/blog/network-protocols/)
-[ixbt](https://www.ixbt.com/news/2021/11/01/nazvany-samye-populjarnye-brauzery-v-mire--v-rossii-kartina-silno-otlichaetsja-ot-obshemirovoj.html)
+##[wikipedia](https://ru.wikipedia.org/wiki/DNS)
+##[selectel](https://selectel.ru/blog/network-protocols/)
+##[ixbt](https://www.ixbt.com/news/2021/11/01/nazvany-samye-populjarnye-brauzery-v-mire--v-rossii-kartina-silno-otlichaetsja-ot-obshemirovoj.html)
