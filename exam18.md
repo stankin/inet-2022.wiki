@@ -53,7 +53,7 @@
 3. [📑 ГОСТ 17657-79 Передача данных. Термины и определения](https://docs.cntd.ru/document/1200015668?section=text)
 4. [📃 Аналоговые, дискретные и цифровые сигналы](http://electricalschool.info/automation/2238-analogovye-diskretnye-i-cifrovye-signaly.html)
 5. [📑 MVC](https://okoff.github.io/oop/Все%20лекции.pdf#page=95)
-6. [📑 MVC habr](https://habr.com/ru/post/49718/)
+6. [📑 MVC Framework: большое введение для начинающих](https://habr.com/ru/post/49718/)
 
 
 
