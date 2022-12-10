@@ -77,6 +77,15 @@ GitLab предоставляет возможности:
 Вычислительная мощность центров обработки данных обычно расположена в специализированном здании.
 
 **ИСТОЧНИКИ**
+1. [https://www.tadviser.ru](https://www.tadviser.ru)
+2. [https://blog.skillfactory.ru/glossary/czod/](https://blog.skillfactory.ru/glossary/czod/)
+3. [https://itglobal.com/ru-ru/company/blog/data-center-brief-explanation/](https://itglobal.com/ru-ru/company/blog/data-center-brief-explanation/)
+4. [https://about.gitlab.com/why-gitlab/](https://about.gitlab.com/why-gitlab/)
+5. [https://www.cloud4y.ru](https://www.cloud4y.ru)
+6. [https://github.com](https://github.com)
+7. [https://habr.com/ru/company/otus/blog/515078/](https://habr.com/ru/company/otus/blog/515078/)
+8. [https://medium.com](https://medium.com)
+
 1. [📑 Учебный материал (лекция, практикум...) или стандарт]()
 2. [📃 Научно-популярная или техническая статья (Википедия...)]()
 3. [🎦 Видео-ролик]()
