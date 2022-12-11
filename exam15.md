@@ -12,11 +12,9 @@
 Единый указатель ресурсов (англ. URL — Uniform Resource Locator) — единообразный локатор (определитель местонахождения) ресурса. Ранее назывался Universal Resource Locator — универсальный локатор ресурса. URL — это стандартизированный способ записи адреса ресурса в сети Интернет.
 
 Изначально локатор URL был разработан как система для максимально естественного указания на местонахождения ресурсов в сети. Локатор должен был быть легко расширяемым и использовать лишь ограниченный набор ASCII - символов (к примеру, пробел никогда не применяется в URL). В связи с этим, возникла следующая традиционная форма записи URL:
-
 ```
 <схема>://<логин>:<пароль>@<хост>:<порт>/<URL-путь>
 ```
-
 * Схема – это тот протокол передачи данных, по которому, происходит обращение к ресурсу (http/https).
 
 * Логин и пароль — имя пользователя и пароль, используемые для доступа к ресурсу. Связка логин и пароль не всегда используется. Например, для доступа к какой-либо веб-странице, по протоколу http – как правило, эти данные не указывают.
@@ -195,13 +193,17 @@ JSON хранит все свои данные в формате карты (п�
 
 1. 📑 [Лекции по дисциплине "Интернет-технологии"](https://okoff.github.io/oop/Все%20лекции.pdf)
 
-2. 📃 [I. Коротко об XML — Документация Краткое руководство по XML 01.12.2015 v2](https://xml.readthedocs.io/xml-intro.html)
+2. 📃 [Представление об URL (универсальный указатель ресурсов), его структура](https://lektsii.org/11-59099.html)
 
-3. 📃 [XML Schema (W3C) — Википедия](https://ru.wikipedia.org/wiki/XML_Schema_(W3C))
+3. 📃 [Абсолютные и относительные URL-адреса](https://learn.microsoft.com/ru-ru/office/client-developer/access/desktop-database-reference/absolute-and-relative-urls)
 
-4. 📃 [JSON — Википедия](https://ru.wikipedia.org/wiki/JSON)
+4. 📃 [I. Коротко об XML — Документация Краткое руководство по XML 01.12.2015 v2](https://xml.readthedocs.io/xml-intro.html)
 
-5. 💬 [JSON vs XML in 2022: Comparing Features and Examples](https://hackr.io/blog/json-vs-xml)
+5. 📃 [XML Schema (W3C) — Википедия](https://ru.wikipedia.org/wiki/XML_Schema_(W3C))
+
+6. 📃 [JSON — Википедия](https://ru.wikipedia.org/wiki/JSON)
+
+7. 💬 [JSON vs XML in 2022: Comparing Features and Examples](https://hackr.io/blog/json-vs-xml)
 
 **ИСТОЧНИКИ**
 
