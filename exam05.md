@@ -9,11 +9,10 @@
 
 Выполнили: Степанов Даниил ИДМ-22-01, Мардонов Мехриддин ИДМ 22-04
 
-# [Мардонов Мехриддин ИДМ 22-04 - Билет №5](https://docs.google.com/document/d/1fsrdIR9EU7WEpb7_9MV4_BorNIlT6wuL/edit?usp=sharing&ouid=106014295578251275676&rtpof=true&sd=true) 
 ИСТОЧНИКИ
-
+ 
 1. [📑 Учебный материал (лекция, практикум...) или стандарт](https://github.com/stankin/inet-2022/wiki/exam09);
 2. [📃 Научно-популярная или техническая статья (Википедия...)](https://github.com/stankin/inet-2022/wiki/exam09);
 3. [🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam09);
 4. [💻 Веб-приложение](https://github.com/stankin/inet-2022/wiki/exam09);
-5. [💬 Чье-то мнение (хабр...)](https://github.com/stankin/inet-2022/wiki/exam09).
+5. [💬 Чье-то мнение (Мардонов Мехриддин ИДМ 22-04 - Билет №5)](https://docs.google.com/document/d/1fsrdIR9EU7WEpb7_9MV4_BorNIlT6wuL/edit?usp=sharing&ouid=106014295578251275676&rtpof=true&sd=true).
