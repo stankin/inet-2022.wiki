@@ -60,10 +60,10 @@ CSS используется создателями веб-страниц для
 1. [📑 Лекции по дисциплине "Интернет-технологии"](https://edu.stankin.ru/pluginfile.php/252492/mod_resource/content/1/%D0%92%D1%81%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.pdf)
 2. [📑 Лекции ИТЭ: Лекция 1. Понятие информации, ее виды и свойства. Классификация информации.](https://studfile.net/preview/4404078) 
 3. [📑 Лекция №1_Информатика: Информационные процессы и технологии.](https://studfile.net/preview/5133467)
-4. [📑 Определение "Информационная система (ИС)".](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
+4. [📑 Понятие "Информационная система (ИС)".](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F_%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
 5. [📑 Статья 6.10. Полномочия операторов информационной системы и оператор инфраструктуры, обеспечивающей функционирование информационной системы. Федеральный закон «Об информации, информационных технологиях и о защите информации».](https://www.consultant.ru/document/cons_doc_LAW_23735/acdf93120b6645c638c9c91b70c82db246ed9ddb/?ysclid=lbmidakhup234578361)
-6. [📑 Определение "Язык разметки HTML"](https://ru.wikipedia.org/wiki/HTML)
-7. [📑 Блочные элементы](https://developer.mozilla.org/ru/docs/Web/HTML/Block-level_elements)
-8. [📑 Лекция 3. Основы CSS: 1. Введение в каскадные таблицы стилей](https://studfile.net/preview/5299587/)
+6. [📑 Понятие "Язык разметки HTML".](https://ru.wikipedia.org/wiki/HTML)
+7. [📑 Блочные элементы.](https://developer.mozilla.org/ru/docs/Web/HTML/Block-level_elements)
+8. [📑 Лекция 3. Основы CSS: 1. Введение в каскадные таблицы стилей.](https://studfile.net/preview/5299587/)
 
 
