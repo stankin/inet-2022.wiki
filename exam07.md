@@ -245,6 +245,7 @@ Canvas позволяет разместить на холсте: картинк
 * Есть много библиотек.
 
 **ИСТОЧНИКИ**
+* [📃 Индустриальный IOT](https://www.tadviser.ru/index.php/Статья:IIoT_-_Industrial_Internet_of_Things_(Промышленный_интернет_вещей))
 * [💬 Что такое кибербезопасность?](https://aws.amazon.com/ru/what-is/cybersecurity/)
 * [📃 CSS](https://ru.wikipedia.org/wiki/CSS)
 * [📃 Canvas (HTML)](https://ru.wikipedia.org/wiki/Canvas_(HTML))
