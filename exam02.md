@@ -62,10 +62,10 @@ CI/CD-конвейеры предназначены для организаци�
 
 
 **ИСТОЧНИКИ**
-1. 📑[Лекции по дисциплине "Интернет-технологии"](https://edu.stankin.ru/pluginfile.php/252492/mod_resource/content/1/%D0%92%D1%81%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.pdf)
-2. 📑[Информационные технологии в управлении](https://intuit.ru/studies/courses/1055/271/info)
-3. 📑[OWL](http://sewiki.ru/OWL)
-4. 📑[Элементы семантической паутины.Хабр](https://habr.com/ru/post/79210/)
-5. 📑[Непрерывная интеграция](https://www.infoworld.com/article/3295900/what-is-continuous-integration-ci-faster-better-software-development.html) 
-6. [Как автоматическое тестирование создает условия для внедрения DevOps](https://www.atlassian.com/ru/devops/devops-tools/test-automation)
-7. [Автоматическое тестирование ПО](https://www.atlassian.com/ru/continuous-delivery/software-testing/automated-testing)
+1. 🎄[Лекции по дисциплине "Интернет-технологии"](https://edu.stankin.ru/pluginfile.php/252492/mod_resource/content/1/%D0%92%D1%81%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.pdf)
+2. 🎄[Информационные технологии в управлении](https://intuit.ru/studies/courses/1055/271/info)
+3. 🎄[OWL](http://sewiki.ru/OWL)
+4. 🎄[Элементы семантической паутины.Хабр](https://habr.com/ru/post/79210/)
+5. 🎄[Непрерывная интеграция](https://www.infoworld.com/article/3295900/what-is-continuous-integration-ci-faster-better-software-development.html) 
+6. 🎄[Как автоматическое тестирование создает условия для внедрения DevOps](https://www.atlassian.com/ru/devops/devops-tools/test-automation)
+7. 🎄[Автоматическое тестирование ПО](https://www.atlassian.com/ru/continuous-delivery/software-testing/automated-testing)
