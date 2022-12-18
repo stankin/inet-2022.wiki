@@ -29,7 +29,7 @@
 
 Пассивное сетевое оборудование
 
-Пассивное сетевое оборудование - оборудование, не получающее питание от электрической сети или других источников питания и выполняющее функции распределения или снижения уровня сигналов. К такому оборудованию можно отнести:
+Пассивное сетевое оборудование - оборудование, не получающее питание от электрической сети или других источников питания и выполняющее функции распределения или снижения уровня сигналов[[8]](https://www.pdb-energo.ru/sites/default/files/2021-08/a163_gost_r_51513-99_sovmestimost_tehnicheskih_sredstv_elektromagnitnaya._oborudovanie_raspredelitelnyh_setey_priemnyh_sistem_televideniya_i_radioveshchaniya._normy_elektromagnitnyh_pomeh.pdf). К такому оборудованию можно отнести:
 Кабели (коаксиальный и витая пара).
 Вилка/розетка (RG58,RJ45, RJ11, GG45).
 Повторитель (репитер), патч-панель, концентратор (хаб).
@@ -138,5 +138,6 @@
 5. [💬 Эмуляторы, симуляторы или тестовые фермы. Что выбрать для мобильного тестирования?](https://habr.com/ru/company/sbermarket/blog/690906)
 6. [📃 Урок 2. Реальное устройство против эмулятора](https://coderlessons.com/tutorials/kachestvo-programmnogo-obespecheniia/mobilnoe-testirovanie/2-realnoe-ustroistvo-protiv-emuliatora)
 7. [💬 Сетевое оборудование:](https://ru.wikipedia.org/wiki/Сетевое_оборудование)
+8. [📃 Пассивное оборудование:](https://www.pdb-energo.ru/sites/default/files/2021-08/a163_gost_r_51513-99_sovmestimost_tehnicheskih_sredstv_elektromagnitnaya._oborudovanie_raspredelitelnyh_setey_priemnyh_sistem_televideniya_i_radioveshchaniya._normy_elektromagnitnyh_pomeh.pdf)
 > 3. [🎦 Видео-ролик]()
 > 4. [💻 Веб-приложение]()
