@@ -141,7 +141,7 @@
 **Понятия активного и пассивного сетевого оборудования; Проводные линии связи:**
 
 1. [📃 Сетевое оборудование](https://ru.wikipedia.org/wiki/Сетевое_оборудование)
-2. [📃 ГОСУДАРСТВЕННЫЙ СТАНДАРТ РОССИЙСКОЙ ФЕДЕРАЦИИ. Совместимость технических средств электромагнитная. ОБОРУДОВАНИЕ РАСПРЕДЕЛИТЕЛЬНЫХ СЕТЕЙ ПРИЕМНЫХ СИСТЕМ ТЕЛЕВИДЕНИЯ И РАДИОВЕЩАНИЯ. Нормы электромагнитных помех, требования помехоустойчивости и методы испытаний](https://www.pdb-energo.ru/sites/default/files/2021-08/a163_gost_r_51513-99_sovmestimost_tehnicheskih_sredstv_elektromagnitnaya._oborudovanie_raspredelitelnyh_setey_priemnyh_sistem_televideniya_i_radioveshchaniya._normy_elektromagnitnyh_pomeh.pdf)
+2. [📃 Государственный стандарт РФ ГОСТ Р 51513-99 "Совместимость технических средств электромагнитная. Оборудование распределительных сетей приемных систем телевидения и радиовещания. Нормы электромагнитных помех, требования помехоустойчивости и методы испытаний"](https://www.pdb-energo.ru/sites/default/files/2021-08/a163_gost_r_51513-99_sovmestimost_tehnicheskih_sredstv_elektromagnitnaya._oborudovanie_raspredelitelnyh_setey_priemnyh_sistem_televideniya_i_radioveshchaniya._normy_elektromagnitnyh_pomeh.pdf)
 ***
 **Использование симуляторов и эмуляторов в разработке веб-приложений:**
 
