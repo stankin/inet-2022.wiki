@@ -145,14 +145,21 @@
 
 
 **ИСТОЧНИКИ**
+
+**Понятия активного и пассивного сетевого оборудования; Проводные линии связи:**
+
 1. [📃 Сетевое оборудование](https://ru.wikipedia.org/wiki/Сетевое_оборудование)
 2. [📃 ГОСУДАРСТВЕННЫЙ СТАНДАРТ РОССИЙСКОЙ ФЕДЕРАЦИИ. Совместимость технических средств электромагнитная. ОБОРУДОВАНИЕ РАСПРЕДЕЛИТЕЛЬНЫХ СЕТЕЙ ПРИЕМНЫХ СИСТЕМ ТЕЛЕВИДЕНИЯ И РАДИОВЕЩАНИЯ. Нормы электромагнитных помех, требования помехоустойчивости и методы испытаний](https://www.pdb-energo.ru/sites/default/files/2021-08/a163_gost_r_51513-99_sovmestimost_tehnicheskih_sredstv_elektromagnitnaya._oborudovanie_raspredelitelnyh_setey_priemnyh_sistem_televideniya_i_radioveshchaniya._normy_elektromagnitnyh_pomeh.pdf)
 ***
+**Использование симуляторов и эмуляторов в разработке веб-приложений:**
+
 1. [📑 Лекции по дисциплине "Интернет технологии"](https://edu.stankin.ru/pluginfile.php/252492/mod_resource/content/1/%D0%92%D1%81%D0%B5%20%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%B8.pdf)
 2. [📃 Эмуляторы и симуляторы: в чем разница?](https://testengineer.ru/ehmulyatory-i-simulyatory-v-chem-raznica)
 3. [💬 Эмуляторы и симуляторы vs реальные устройства для автоматизации тестирования](https://habr.com/ru/company/otus/blog/596371)
 4. [💬 Тестирование мобильных приложений: альтернативы реальным девайсам](https://www.it-world.ru/tech/practice/167966.html)
 5. [💬 Эмуляторы, симуляторы или тестовые фермы. Что выбрать для мобильного тестирования?](https://habr.com/ru/company/sbermarket/blog/690906)
 6. [📃 Урок 2. Реальное устройство против эмулятора](https://coderlessons.com/tutorials/kachestvo-programmnogo-obespecheniia/mobilnoe-testirovanie/2-realnoe-ustroistvo-protiv-emuliatora)
+
+Удалить (если не используется):
 > 3. [🎦 Видео-ролик]()
 > 4. [💻 Веб-приложение]()
