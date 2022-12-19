@@ -64,7 +64,7 @@
 #### Скрученная пара проводов называется витой парой [twisted pair].
 Провода скручиваются для устранения взаимного влияния между электрическими токами в проводниках. Витая пара существует в экранированном варианте [Shielded Twisted Pair, STP], когда пара медных проводов обертывается в изоляционный экран, и неэкранированная [Unshielded Twisted Pair, UTP], когда изоляционная оболочка отсутствует. Одна или несколько витых пар сводятся в кабели, имеющие защитную оболочку [рис. 1].
 
-![image](https://b895108c-a-62cb3a1a-s-sites.googlegroups.com/site/vikmalko95/osnovnye-vidy-linij-svazi/provodnye-linii-svazi/05.gif?attachauth=ANoY7cqBJYYb6829AZ1vErrURLuXpnOCH1pchajBqvZaQ0bwZKnHdeCFdJY-0V0UIyIgbogcm1OH1pBJugr5zQo5uHW7CnAtljyGaXVmYStQOdKAsVbsY-kEzFp1F0XbgxS6Yhr-zY38NSal4jqiox7IN5yGubG3Ej3TQtAPoQ_go5TP8VBlDkrH0rS-j9zX236MAOVVhiqVYZbkA8JD5vhRh7qx9SubeAzjY_WGYZO58AN4SAMfbzVse_5IbrkvS0CoYBgwRN8DWckL2hbagU9eCRonukCC2Q%3D%3D&attredirects=0)
+![image](https://radio-sgom.ru/wp-content/uploads/5/5/2/5522b3f9a8ba831a0c9b83e3ec727543.jpeg)
 
 Неэкранированная витая пара имеет широкий спектр применения. Она используется как в телефонных, так и в компьютерных сетях. В настоящее время кабель UTP является популярной средой для передачи информации на короткие расстояния [около 100 метров] Кабели на основе витой пары в зависимости от электрических и механических характеристик делятся на 5 категорий. В компьютерных сетях широко применяются кабели 3 и 5 категорий, которые описаны в американском стандарте EIA/TIA-568А.
 
@@ -73,7 +73,7 @@
 
 Коаксиальный кабель состоит из двух изолированных между собой концентрических проводников, из которых внешний имеет вид трубки [рис. 2].
 
-![image](https://b895108c-a-62cb3a1a-s-sites.googlegroups.com/site/vikmalko95/osnovnye-vidy-linij-svazi/provodnye-linii-svazi/05_1.gif?attachauth=ANoY7cpuAxnx7bV-YK48rbHkCgtODxzc40P9XF64yb_bQ-ASLVssU4rCch-PV3fz5Q6Yf83VBuEIBGl1G-XNQMtatUjNjD3vawJj0q3KPzrUjZdSQ7yOSAAFnm4ezqrlaaDi_2b1NxfsSQwoKKdhBb3u4nlyl79qsTMFxmgBslMteAzcysiY-upF6l1kD7kfPyGdm-HI92YP7RZpgf2OsZjWrg5A2UlMaG0KRbcS7yvUVO1RsUmvqAPlFjIqqAU6yckzFMmSQNTaTQhZwo0XOG1eZFgkmuTUlg%3D%3D&attredirects=0)
+![image](https://tcom-group.com/image/catalog/news/2018/Coaxial_cable.jpg)
 
 За счет такой конструкции коаксиальный кабель меньше подвержен внешним электромагнитным воздействиям, поэтому возможно его использование на более высоких скоростях передачи данных. Кроме этого, данные кабели из-за относительно толстой центральной жилы характеризуются минимальным ослаблением электрического сигнала, что позволяет передавать информацию на достаточно большие расстояния. Полоса пропускания коаксиального кабеля может составлять более 1 ГГц/км, а затухание - менее 20 дБ/км на частоте 1 ГГц.
 
@@ -86,12 +86,14 @@
 
 Волоконно-оптические кабели состоят из центрального проводника света [сердцевины] - стеклянного волокна, окруженного другим слоем стекла - оболочкой, обладающей меньшим показателем преломления, чем сердцевина. Распространясь по сердцевине, лучи света не выходят за ее пределы, отражаясь от оболочки. Каждое стеклянное оптоволокно передает сигналы только в одном направлении.
 
+![image](http://xn--80acmavefyikz8i.xn--p1ai/image/catalog/inkab/mainopticalcable/grunt/das-p-40-80kn/145918052019.jpg)
+
 В зависимости от распределения показателя преломления и от величины диаметра сердечника различают:
 1. Многомодовое волокно со ступенчатым изменением показателя преломления [рис.3, а];
 2. Многомодовое волокно с плавным изменением показателя преломления [рис.3, б];
 3. Одномодовое волокно [рис.3, в].
 
-![image](https://b895108c-a-62cb3a1a-s-sites.googlegroups.com/site/vikmalko95/osnovnye-vidy-linij-svazi/provodnye-linii-svazi/05_2.gif?attachauth=ANoY7cp-OVDbtzhHe9q3DAcj5Cz_QUM3eLrP-R8jy5NOT5iGruw72lLXA1ocAmCaxosbTcBBDVfGpyuEEUEEOinLtFKqHUwhlyQnDjnpBnzjIxflvyXnnwL1TPvfP-CBB6hQpuubZXAf8joMWQgSksaBrln1gFQEx2v1RrYUlj2xSL8topJTaPQc9N0N4LCr_aN-25-cV9Tp3f3c5X6KlXs5SPs7WM1M_k-YKx-7MDbLTi9uPaeTANupm1QthFJkbfXMJSqx85pTbHHaS-cfhCBevPaHo0OGTA%3D%3D&attredirects=0)
+![image](https://www.el-cab.ru/img/volokonno-opticheskij-kabel-eto_2.jpg)
 
 В одномодовом кабеле [Single Mode Fiber, SMF] используется центральный проводник очень малого диаметра, соизмеримого с длинной волны света - от 5 до 10 мкм. При этом практически все лучи распространяются вдоль оптической оси сердцевины, не отражаясь от оболочки. Полоса пропускания одномодового кабеля очень широкая - до сотен гигагерц на километр. Изготовления тонких качественных волокон для одномодового кабеля представляет сложный технологический процесс, что делает кабель достаточно дорогим.
 
