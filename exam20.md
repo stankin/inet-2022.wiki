@@ -195,6 +195,7 @@
 
 1. [📃 Сетевое оборудование](https://ru.wikipedia.org/wiki/Сетевое_оборудование)
 2. [📃 Государственный стандарт РФ ГОСТ Р 51513-99 "Совместимость технических средств электромагнитная. Оборудование распределительных сетей приемных систем телевидения и радиовещания. Нормы электромагнитных помех, требования помехоустойчивости и методы испытаний"](https://www.pdb-energo.ru/sites/default/files/2021-08/a163_gost_r_51513-99_sovmestimost_tehnicheskih_sredstv_elektromagnitnaya._oborudovanie_raspredelitelnyh_setey_priemnyh_sistem_televideniya_i_radioveshchaniya._normy_elektromagnitnyh_pomeh.pdf)
+3. [📃 Проводные линии связи](https://sites.google.com/site/vikmalko95/osnovnye-vidy-linij-svazi/provodnye-linii-svazi)
 ***
 **Использование симуляторов и эмуляторов в разработке веб-приложений:**
 
