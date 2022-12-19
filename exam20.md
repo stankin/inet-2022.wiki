@@ -60,7 +60,8 @@
 2. Коаксиальный кабель с медной жилой
 3. Волоконно-оптический кабель.
 
-Скрученная пара проводов называется витой парой [twisted pair]. Провода скручиваются для устранения взаимного влияния между электрическими токами в проводниках. Витая пара существует в экранированном варианте [Shielded Twisted Pair, STP], когда пара медных проводов обертывается в изоляционный экран, и неэкранированная [Unshielded Twisted Pair, UTP], когда изоляционная оболочка отсутствует. Одна или несколько витых пар сводятся в кабели, имеющие защитную оболочку [рис. 1].
+#### Скрученная пара проводов называется витой парой [twisted pair].
+Провода скручиваются для устранения взаимного влияния между электрическими токами в проводниках. Витая пара существует в экранированном варианте [Shielded Twisted Pair, STP], когда пара медных проводов обертывается в изоляционный экран, и неэкранированная [Unshielded Twisted Pair, UTP], когда изоляционная оболочка отсутствует. Одна или несколько витых пар сводятся в кабели, имеющие защитную оболочку [рис. 1].
 
 ![image](https://b895108c-a-62cb3a1a-s-sites.googlegroups.com/site/vikmalko95/osnovnye-vidy-linij-svazi/provodnye-linii-svazi/05.gif?attachauth=ANoY7cqBJYYb6829AZ1vErrURLuXpnOCH1pchajBqvZaQ0bwZKnHdeCFdJY-0V0UIyIgbogcm1OH1pBJugr5zQo5uHW7CnAtljyGaXVmYStQOdKAsVbsY-kEzFp1F0XbgxS6Yhr-zY38NSal4jqiox7IN5yGubG3Ej3TQtAPoQ_go5TP8VBlDkrH0rS-j9zX236MAOVVhiqVYZbkA8JD5vhRh7qx9SubeAzjY_WGYZO58AN4SAMfbzVse_5IbrkvS0CoYBgwRN8DWckL2hbagU9eCRonukCC2Q%3D%3D&attredirects=0)
 
