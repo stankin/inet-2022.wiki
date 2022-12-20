@@ -44,7 +44,7 @@
 
 
 ## ИСТОЧНИКИ
-  1. [Понятие интернет-провайдера](https://dic.academic.ru/dic.nsf/ruwiki/10510),
-  2. [Статья на портале РБК](https://trends.rbc.ru/trends/industry/61e686cd9a7947865a134bb6),
-  3. [Понятие о магистральных интернет-провайдерах](https://www.pcmag.com/encyclopedia/term/tier-1-network),
-  4. [Постановление Правительства РФ от 18.02.2005 №87 «Об утверждении перечня наименований услуг связи, вносимых в лицензии, и перечней лицензионных условий»](http://pravo.gov.ru/proxy/ips/?docbody=&nd=102091109&intelsearch=%CF%EE%F1%F2%E0%ED%EE%E2%EB%E5%ED%E8%E5+%CF%F0%E0%E2%E8%F2%E5%EB%FC%F1%F2%E2%E0+%D0%D4+%EE%F2+18.02.2005+%B9+87),
+  1. [📑Понятие интернет-провайдера](https://dic.academic.ru/dic.nsf/ruwiki/10510),
+  2. [📃Статья на портале РБК](https://trends.rbc.ru/trends/industry/61e686cd9a7947865a134bb6),
+  3. [📃Понятие о магистральных интернет-провайдерах](https://www.pcmag.com/encyclopedia/term/tier-1-network),
+  4. [📑Постановление Правительства РФ от 18.02.2005 №87 «Об утверждении перечня наименований услуг связи, вносимых в лицензии, и перечней лицензионных условий»](http://pravo.gov.ru/proxy/ips/?docbody=&nd=102091109&intelsearch=%CF%EE%F1%F2%E0%ED%EE%E2%EB%E5%ED%E8%E5+%CF%F0%E0%E2%E8%F2%E5%EB%FC%F1%F2%E2%E0+%D0%D4+%EE%F2+18.02.2005+%B9+87),
