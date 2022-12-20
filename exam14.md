@@ -245,6 +245,8 @@ TDD задает следующий порядок этапов программ
 2. [💬 TDDx2, BDD, DDD, FDD, MDD и PDD, или все, что вы хотите узнать о Driven Development](https://habr.com/ru/post/459620/) 
 3. [💬 Введение в программирование через поведение (BDD)](https://habr.com/ru/post/216923/)
 4. [💬 Что такое облачные вычисления. Обзор|Yandex Cloud](https://cloud.yandex.ru/blog/posts/2022/04/cloud-computing)
+5. [💬 Сравнение IaaS, PaaS и SaaS](https://www.reg.ru/blog/sravnenie-iaas-paas-saas/)
+6. [📑 НОУ ИНТУИТ | Лекция | Современные технологии тестирования](https://intuit.ru/studies/courses/955/285/lecture/7170)
 
 ИСТОЧНИКИ
 
