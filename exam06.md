@@ -65,4 +65,4 @@
 3. [🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam09);
 4. [💻 Веб-приложение](https://github.com/stankin/inet-2022/wiki/exam09);
 5. [💬 Чье-то мнение (хабр...)](https://github.com/stankin/inet-2022/wiki/exam09).
-6. [Научный журнал "Молодой учёный"](https://moluch.ru/archive/434/95126/)
+6. [📃 Научный журнал "Молодой учёный"](https://moluch.ru/archive/434/95126/)
