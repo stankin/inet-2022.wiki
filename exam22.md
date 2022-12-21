@@ -310,8 +310,8 @@ Git-flow можно использовать для веб-проектов, в 
 9. [📃 Шлюз в компьютерной сети](https://cftv.ru/shlyuz-chto-eto-takoe-v-kompyuternoj-seti/);
 10. [📃 Мосты. Шлюзы](https://teacherbox.ru/arhiv/pm01/lessonpm01/mostshluz/.html);
 11. [📃 Прокси-сервер](https://wiki2.info/Прокси-сервер);
-12. [📃 Технологии межсетевого экранирования](https://yztm.ru/lekc2/l21/).
-13. [📃 Компьютерные сети Виктор Олифер](https://www.bsuir.by/m/12_100229_1_85460.pdf).
-14. [📃 Межсетевой экран](https://mcs.mail.ru/blog/mezhsetevoy-ekran-chto-eto-takoe-i-kak-on-zashchishchaet).
-15. [📃 Прокси-сервер](https://proxy-rating.com/articles/chto-takoe-proksi-server/).
+12. [📃 Технологии межсетевого экранирования](https://yztm.ru/lekc2/l21/);
+13. [📃 Компьютерные сети Виктор Олифер](https://www.bsuir.by/m/12_100229_1_85460.pdf);
+14. [📃 Межсетевой экран](https://mcs.mail.ru/blog/mezhsetevoy-ekran-chto-eto-takoe-i-kak-on-zashchishchaet);
+15. [📃 Прокси-сервер](https://proxy-rating.com/articles/chto-takoe-proksi-server/);
 16. [📃 Программная и аппаратная маршрутизация](https://megalektsii.ru/s14774t9.html).
