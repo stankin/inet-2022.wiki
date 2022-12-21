@@ -14,8 +14,8 @@
 
 Интернет - всемирная система, состоящая из объединенных компьютерных сетей на базе протокола TCP/IP. Это невероятное изобретение 20 века с последующим развитием в 21 веке. Сейчас интернет - это не просто сеть, а целая информационная вселенная, подчиняющаяся техническим, социальным и государственным законам в различных ее частях.
 
-<!-- ![Визуальная карта интернета](https://img1.tehpodderzka.ru/images/internet/internet1.jpg) -->
-<img src="https://img1.tehpodderzka.ru/images/internet/internet1.jpg" width="740" height="610" align="left">
+![Визуальная карта интернета](https://img1.tehpodderzka.ru/images/internet/internet1.jpg)
+<!-- <img src="https://img1.tehpodderzka.ru/images/internet/internet1.jpg" width="740" height="610" align="left"> -->
 
 #### Дата возникновения интернета
 
