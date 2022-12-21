@@ -204,4 +204,5 @@ Node.js представляет собой программную платфо�
 8. [Верстка сайта: инструкция для начинающих](https://timeweb.com/ru/community/articles/verstka-sayta-instrukciya-dlya-nachinayushchih)
 9. [Методы верстки сайтов](https://webformyself.com/metody-verstki-sajtov/)
 10. [Современные технологии верстки и front-end](https://depix.ru/articles/sovremennye_tehnologii_verstki_i_front_end)
-11. [Билет 4](https://github.com/stankin/inet-2022/wiki/exam04)
+11. [Подробное руководство по CSS Grid - описание свойств, примеры](https://html5book.ru/css-grid/)
+12. [Билет 4](https://github.com/stankin/inet-2022/wiki/exam04)
