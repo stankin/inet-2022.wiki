@@ -40,7 +40,7 @@ _**Фреймворки**_ — это программные продукты, �
 
 **ИСТОЧНИКИ**
 
-1. [📑 студопедия](https://studopedia.ru/7_136054_kanali-peredachi-dannih.html?ysclid=lbwimy0akp451378279)
+1. [📑 Каналы передачи данных - студопедия](https://studopedia.ru/7_136054_kanali-peredachi-dannih.html?ysclid=lbwimy0akp451378279)
 2. [📃 А.А. Байдыбеков "Современные фреймворки для разработки веб-приложений"](https://cyberleninka.ru/article/n/sovremennye-freymvorki-dlya-razrabotki-web-prilozheniy/viewer)
 3. [🎦 Видео-ролик]()
 4. [💻 Веб-приложение]()
