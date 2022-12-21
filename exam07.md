@@ -249,6 +249,7 @@ Canvas позволяет разместить на холсте: картинк
 * [💬 Что такое кибербезопасность?](https://aws.amazon.com/ru/what-is/cybersecurity/)
 * [📃 CSS](https://ru.wikipedia.org/wiki/CSS)
 * [📃 Canvas (HTML)](https://ru.wikipedia.org/wiki/Canvas_(HTML))
+* [🎦 Интервью с экспертом](https://www.youtube.com/watch?v=NpYB_L4Br0Y)
 
 
 **ИСТОЧНИКИ**
