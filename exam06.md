@@ -133,6 +133,6 @@ $("#test").hide() - скрывает элемент с id="test".
 
 1. [📃 Научно-популярная или техническая статья](https://htmlweb.ru/java/jquery.php);
 2. [📃 Научно-популярная или техническая статья (Википедия)](https://en.wikipedia.org/wiki/JQuery);
-3. [💬 Чье-то мнение (хабр...)](https://habr.com/ru/company/cloud_mts/blog/485394/).
+3. [💬 Чье-то мнение (хабр...)](https://habr.com/ru/company/cloud_mts/blog/485394/);
 4. [💬 Чье-то мнение (vc.ru...)](https://vc.ru/u/808149-bezlimit-v-dom/271398-kak-poyavilsya-internet).
 
