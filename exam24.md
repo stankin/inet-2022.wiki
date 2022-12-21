@@ -102,10 +102,3 @@ GitHub так же предоставляет множество возможн�
 7. [💬 Habr: Что такое CI/CD](https://habr.com/ru/company/otus/blog/515078/)
 8. [💬 Medium: CI/CD](https://medium.com/devops-dudes/what-is-ci-cd-continuous-integration-continuous-delivery-in-2020-988765f5d116)
 9. [💬 Prognote: GitHub и GitLab](https://prognote.ru/other/github-or-gitlab/)
-
-__________________
-1. [📑 Учебный материал (лекция, практикум...) или стандарт]()
-2. [📃 Научно-популярная или техническая статья (Википедия...)]()
-3. [🎦 Видео-ролик]()
-4. [💻 Веб-приложение]()
-5. [💬 Чье-то мнение (хабр...)]()
