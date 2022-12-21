@@ -225,5 +225,5 @@ Git-flow можно использовать для веб-проектов, в 
 4. [📃 Swinopes: программный сетевой шлюз](https://swinopes.livejournal.com/673240.html);
 5. [📃 Web-creator: GIT — система управления версиями](https://web-creator.ru/articles/git);
 6. [📃 Skillfactory: подробно про Git](https://blog.skillfactory.ru/glossary/git/);
-7. [📃 Atlassian: рабочий процесс Git-flow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow).
+7. [📃 Atlassian: рабочий процесс Git-flow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow);
 8. [📃 Wifigid: маршрутизатор](https://wifigid.ru/poleznoe-i-interesnoe/marshrutizator).
