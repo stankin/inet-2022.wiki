@@ -96,7 +96,6 @@ _**Модель OSI**_ — это модель, позволяющая разн�
 Единица данных, которой оперирует прикладной уровень, обычно
 называется _сообщением_.
 
-![](https://zvondozvon.ru/wp-content/uploads/2018/12/kanal.jpg)
 ![](https://urpylka.com/posts/post-39/images/osi-model.png)
 
 Недостатки OSI:
