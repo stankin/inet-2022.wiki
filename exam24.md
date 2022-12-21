@@ -93,16 +93,17 @@ GitHub так же предоставляет множество возможн�
 Вычислительная мощность центров обработки данных обычно расположена в специализированном здании.
 
 **ИСТОЧНИКИ**
-1. [Tadviser: Центры обработки данных - ТЕХНОЛОГИИ для ЦОД](https://www.tadviser.ru/index.php/Центры_обработки_данных_-_технологии_для_ЦОД)
-2. [Skillfactory: ЦОД (центр обработки данных, дата-центр)](https://blog.skillfactory.ru/glossary/czod/)
-3. [itglobal: Как устроен центр обработки данных](https://itglobal.com/ru-ru/company/blog/data-center-brief-explanation/)
-4. [Gitlab: The One DevOps Platform](https://about.gitlab.com/why-gitlab/)
-5. [Cloud4y: Инфраструктура и сервисы для бизнеса](https://www.cloud4y.ru)
-6. [Github.com](https://github.com)
-7. [Habr: Что такое CI/CD?](https://habr.com/ru/company/otus/blog/515078/)
-8. [Medium: CI/CD](https://medium.com/devops-dudes/what-is-ci-cd-continuous-integration-continuous-delivery-in-2020-988765f5d116)
-9. [Prognote: GitHub и GitLab](https://prognote.ru/other/github-or-gitlab/)
+1. [📑 Tadviser: Центры обработки данных - ТЕХНОЛОГИИ для ЦОД](https://www.tadviser.ru/index.php/Центры_обработки_данных_-_технологии_для_ЦОД)
+2. [📑 Skillfactory: ЦОД (центр обработки данных, дата-центр)](https://blog.skillfactory.ru/glossary/czod/)
+3. [📑 Gitglobal: Как устроен центр обработки данных](https://itglobal.com/ru-ru/company/blog/data-center-brief-explanation/)
+4. [📃 Gitlab: The One DevOps Platform](https://about.gitlab.com/why-gitlab/)
+5. [📃 Cloud4y: Инфраструктура и сервисы для бизнеса](https://www.cloud4y.ru)
+6. [📃 Github.com](https://github.com)
+7. [💬 Habr: Что такое CI/CD](https://habr.com/ru/company/otus/blog/515078/)
+8. [💬 Medium: CI/CD](https://medium.com/devops-dudes/what-is-ci-cd-continuous-integration-continuous-delivery-in-2020-988765f5d116)
+9. [💬 Prognote: GitHub и GitLab](https://prognote.ru/other/github-or-gitlab/)
 
+__________________
 1. [📑 Учебный материал (лекция, практикум...) или стандарт]()
 2. [📃 Научно-популярная или техническая статья (Википедия...)]()
 3. [🎦 Видео-ролик]()
