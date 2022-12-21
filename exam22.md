@@ -219,11 +219,11 @@ Git-flow можно использовать для веб-проектов, в 
 - Когда работа над веткой `hotfix` завершается, она сливается с ветками `develop` и `main`.
 
 **ИСТОЧНИКИ**
-1. [📃 Сетевой шлюз](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9_%D1%88%D0%BB%D1%8E%D0%B7);
-2. [📃 Интернет шлюз](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D1%88%D0%BB%D1%8E%D0%B7);
-3. [📃 Аппаратный шлюз безопасности](https://rt-solar.ru/events/blog/3014/);
-4. [📃 Программный сетевой шлюз](https://swinopes.livejournal.com/673240.html);
-5. [📃 Web-creator Git](https://web-creator.ru/articles/git);
-6. [📃 SkillFactory Git](https://blog.skillfactory.ru/glossary/git/);
-7. [📃 Git-flow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow).
+1. [📃 Википедия: Сетевой шлюз](https://ru.wikipedia.org/wiki/%D0%A1%D0%B5%D1%82%D0%B5%D0%B2%D0%BE%D0%B9_%D1%88%D0%BB%D1%8E%D0%B7);
+2. [📃 Википедия: Интернет шлюз](https://ru.wikipedia.org/wiki/%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82-%D1%88%D0%BB%D1%8E%D0%B7);
+3. [📃 Solar: аппаратный шлюз безопасности](https://rt-solar.ru/events/blog/3014/);
+4. [📃 Swinopes: программный сетевой шлюз](https://swinopes.livejournal.com/673240.html);
+5. [📃 Web-creator: GIT — система управления версиями](https://web-creator.ru/articles/git);
+6. [📃 Skillfactory: подробно про Git](https://blog.skillfactory.ru/glossary/git/);
+7. [📃 Atlassian: рабочий процесс Git-flow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow).
 8. [📃 Wifigid: маршрутизатор](https://wifigid.ru/poleznoe-i-interesnoe/marshrutizator).
