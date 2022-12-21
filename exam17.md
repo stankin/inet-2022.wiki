@@ -97,6 +97,7 @@ _**Модель OSI**_ — это модель, позволяющая разн�
 называется _сообщением_.
 
 ![](https://zvondozvon.ru/wp-content/uploads/2018/12/kanal.jpg)
+![](https://urpylka.com/posts/post-39/images/osi-model.png)
 
 Недостатки OSI:
 * Семиуровневая модель OSI считается устаревшей.
