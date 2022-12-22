@@ -159,5 +159,4 @@ Podman — бесплатный сервис для контейнеризаци
   5. [📑Веб-программирование](https://ru.wikipedia.org/wiki/%D0%92%D0%B5%D0%B1-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
   6. [📃Типы и виды соединения](http://ipkey.com.ua/faq/1092-internet-connection-types.html)
   7. [📃Способы подключения к интернету](https://docs.google.com/document/preview?hgd=1&id=1bnN5l5VrZFHMLYHKxr0Jeo7jEerMrDHolnPktrH3lm4)
-
-   8.[📃Стартапы для веб-программирования 2022 ](https://ru.hexlet.io/)
+  8. [📃Стартапы для веб-программирования 2022](https://ru.hexlet.io/)
