@@ -123,5 +123,4 @@ II) Разрабатывать короткие курсы, которые за�
 1. 📃 [Использование программных обработчиков событий в веб-программировании.](https://translated.turbopages.org/proxy_u/en-ru.ru.b69b547b-635855f2-ab269bb8-74722d776562/https/www.freecodecamp.org/news/javascript-event-handlers/)
 2. 📃 [Понятие «компетенция» и ее значение в современном образовании](https://nsportal.ru/shkola/raznoe/library/2017/11/29/ponyatie-kompetentsiya-i-ee-znachenie-v-sovremennom-obrazovanii)
 3. 📃 [Технологии дистанционного обучения и оценки персонала.](https://studref.com/629239/menedzhment/osobennosti_distantsionnogo_obucheniya_personala) 
-4. 📃 [Оценка эффективности обучения.]
-(https://studme.org/1469072626204/menedzhment/osobennosti_distantsionnogo_obucheniya)
+4. 📃 [Оценка эффективности обучения.](https://studme.org/1469072626204/menedzhment/osobennosti_distantsionnogo_obucheniya)
