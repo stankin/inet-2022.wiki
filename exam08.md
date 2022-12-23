@@ -123,7 +123,7 @@
 4.📖[Цифровое общество](http://www.inesnet.ru/wp-content/mag_archive/2017_01/es2017-01-114-126_Ageev_Averyanov_Yevtushenko_Kochetova.pdf)  
 5.📖[Социология цифрового общества](https://earchive.tpu.ru/bitstream/11683/69233/1/m-2021-m42.pdf)  
 6.📖[Цифровое общество: новые возможности и старые угрозы](https://www.researchgate.net/publication/338640223_Cifrovoe_obsestvo_novye_vozmoznosti_i_starye_ugrozy)  
-7.📖[Роль сообществ в цифровой экономике: аналитический обзор](https://habr.com/ru/post/598567/)
+7.📖[Роль сообществ в цифровой экономике: аналитический обзор](https://habr.com/ru/post/598567/)  
 8.📖[ЦИФРОВОЕ ОБЩЕСТВО](https://rfpgu.ru/files/downloads/%D0%BC%D0%BE%D0%BD%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%BE%D0%B5%20%D0%BE%D0%B1%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE.pdf)  
 9.📖[Что такое «Индустрия 4.0»?](https://www.sap.com/cis/insights/what-is-industry-4-0.htm)  
 10.📖[Индустрия 4.0](https://cyberleninka.ru/article/n/industriya-4-0-ponyatie-kontseptsii-tendentsii-razvitiya/viewer)  
