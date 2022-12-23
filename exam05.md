@@ -9,7 +9,7 @@
 
 ***
 
-Выполнили: Степанов Даниил ИДМ-22-01, Семениченко Д.В. ИДМ-22-05, [Мардонов Мехриддин ИДМ-22-04](https://docs.google.com/document/d/1fsrdIR9EU7WEpb7_9MV4_BorNIlT6wuL/edit?usp=sharing&ouid=106014295578251275676&rtpof=true&sd=true)
+Выполнили: Степанов Даниил ИДМ-22-01, Семениченко Д.В. ИДМ-22-05, [Мардонов Мехриддин ИДМ-22-04](https://docs.google.com/document/d/1fsrdIR9EU7WEpb7_9MV4_BorNIlT6wuL/edit?usp=sharing&ouid=106014295578251275676&rtpof=true&sd=true), Шералиев А.А. ИДМ-22-07
 
 ## 1. Понятие технологического уклада. Значение интернета для развития современного общества.
 ### 1.1. Понятие технологического уклада.
@@ -88,6 +88,30 @@
 5. Стиль пользователя с добавлением `!important`.
 
 Самым низким приоритетом обладает стиль браузера — оформление, которое по умолчанию применяется к элементам веб-страницы браузером. Это оформление можно увидеть в случае «голого» HTML, когда к документу не добавляется никаких стилей [5].
+
+**Способы подключения CSS к документу**
+
+Правила CSS могут располагаться как в самом веб-документе, внешний вид которого они описывают, так и во внешних файлах, имеющих расширение .css. Формат CSS — это текстовый файл, в котором содержится перечень правил CSS и комментариев к ним.
+
+Стили CSS могут быть подключены или внедрены в описываемый ими веб-документ четырьмя способами:
+
+- когда описание стилей находится в отдельном файле, оно может быть подключено к документу посредством элемента `<link>`, включённого в элемент `<head>`:
+
+![image](https://user-images.githubusercontent.com/74297019/209347962-90c38745-7c6d-4e44-b299-609a01d56885.png)
+
+- когда файл стилей размещается отдельно от родительского документа, он может быть подключён к документу инструкцией `@import` в элементе`<style>`:
+
+![image](https://user-images.githubusercontent.com/74297019/209348634-054ff43f-d8bc-459f-8763-2c7e2a6a2b5e.png)
+
+- когда стили описаны внутри документа, они могут быть включены в элемент `<style>`, который, включается в элемент `<head>`:
+
+![image](https://user-images.githubusercontent.com/74297019/209348941-7d3cdc1f-ec6b-4998-9ac7-1410c1401f79.png)
+
+- когда стили описаны в теле документа, они могут располагаться в атрибутах отдельного элемента
+
+![image](https://user-images.githubusercontent.com/74297019/209349060-3047fb23-dfa2-4f49-a80f-9ac27fbc5c35.png)
+
+В первых двух случаях к документу применены внешние стили, а во вторых — внутренние стили.
 
 **Структура CSS** представлена на рисунке ниже (см. рисунок 3).
 <p align="center">
@@ -225,11 +249,13 @@
 5. [📃 Каскадирование](http://htmlbook.ru/samcss/kaskadirovanie);
 6. [📃 Основы CSS](https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web/CSS_basics);
 7. [📃 Селекторы CSS](https://loftschool.com/blog/posts/osnovy-css-urok-2/);
-8. [📃 Технологический уклад](https://studme.org/1018052826253/menedzhment/tehnologicheskiy_uklad);
-9. [📃 Технологические уклады: сущность, структура, эволюция](https://studme.org/52432/investirovanie/tehnologicheskie_uklady_suschnost_struktura_evolyutsiya);
-10. [📃 Что такое CSS.](https://skysmart.ru/articles/programming/chto-takoe-css);
-11. [🎦 1 технологический уклад (промышленная революция)](https://www.youtube.com/watch?v=4txkg8dbX4Q&list=PLKhF725nEal0dnvXl4Mzlh9CohK_RDDIG&index=3&ab_channel=ZerotoHero);
-12. [🎦 2 технологический уклад – эра угля и пара](https://www.youtube.com/watch?v=hkeeeIgA8fs&list=PLKhF725nEal0dnvXl4Mzlh9CohK_RDDIG&index=5&ab_channel=ZerotoHero);
-13. [🎦 3 технологический уклад эра стали](https://www.youtube.com/watch?v=kz-lijaBsV8&list=PLKhF725nEal0dnvXl4Mzlh9CohK_RDDIG&index=6&ab_channel=ZerotoHero).
-14.[Основы CSS - Изучение веб-разработки](https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web/CSS_basics)
-15.[display](http://htmlbook.ru/css/display)
+8. [📃 Использование CSS](https://ru.wikipedia.org/wiki/CSS);
+9. [📃 HTML и CSS](https://itchief.ru/html-and-css/selectors);
+10. [📃 Технологический уклад](https://studme.org/1018052826253/menedzhment/tehnologicheskiy_uklad);
+11. [📃 Технологические уклады: сущность, структура, эволюция](https://studme.org/52432/investirovanie/tehnologicheskie_uklady_suschnost_struktura_evolyutsiya);
+12. [📃 Что такое CSS.](https://skysmart.ru/articles/programming/chto-takoe-css);
+13. [🎦 1 технологический уклад (промышленная революция)](https://www.youtube.com/watch?v=4txkg8dbX4Q&list=PLKhF725nEal0dnvXl4Mzlh9CohK_RDDIG&index=3&ab_channel=ZerotoHero);
+14. [🎦 2 технологический уклад – эра угля и пара](https://www.youtube.com/watch?v=hkeeeIgA8fs&list=PLKhF725nEal0dnvXl4Mzlh9CohK_RDDIG&index=5&ab_channel=ZerotoHero);
+15. [🎦 3 технологический уклад эра стали](https://www.youtube.com/watch?v=kz-lijaBsV8&list=PLKhF725nEal0dnvXl4Mzlh9CohK_RDDIG&index=6&ab_channel=ZerotoHero);
+16.[Основы CSS - Изучение веб-разработки](https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web/CSS_basics);
+17.[display](http://htmlbook.ru/css/display);
