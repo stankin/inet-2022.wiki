@@ -76,6 +76,7 @@ Spark Executors
 ![image](https://user-images.githubusercontent.com/84734301/209444879-5b1b918b-682f-4d69-9281-087433281c9e.png)
 
 Workflow приложения Spark
+
 Когда отправляем задание в Spark для обработки, многое остаётся за кулисами.
 
 1. Наше автономное приложение запускается и инициализирует SparkSession. Только при наличии SparkSession приложение называется драйвером.
