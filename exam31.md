@@ -132,3 +132,4 @@ RDD работают путём разделения данных на неск�
 3. [🎦 Видео-ролик от IBM](https://www.youtube.com/watch?v=x_a2xI-yOlA&t=3s)
 4. [💬 Статья на ХАБР](https://habr.com/ru/company/productstar/blog/503580/)
 5. [📃 Техническая статья от онлайн-школы SkillFactory](https://blog.skillfactory.ru/glossary/spark/)
+6. [📃 Техническая статья от ЯндексПрактикума](https://practicum.yandex.ru/blog/chto-takoe-big-data/)
