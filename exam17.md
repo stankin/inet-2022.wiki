@@ -140,8 +140,8 @@ _**Модель OSI**_ — это модель, позволяющая разн�
 4. [📃 Википедия: Веб-интерфейсы](https://ru.wikipedia.org/wiki/Веб-интерфейс)
 5. [📃 Википедия: Модель OSI](https://translated.turbopages.org/proxy_u/en-ru.ru.d424fb96-63a33b70-ad9bf58b-74722d776562/https/en.wikipedia.org/wiki/OSI_layer)
 6. [📃 ПОРТАЛ ЗНАНИЙ](http://npcas.ru/wiki/vzaimosvyaz-otkrytykh-sistem.html#:~:text=%D0%92%D0%B7%D0%B0%D0%B8%D0%BC%D0%BE%D1%81%D0%B2%D1%8F%D0%B7%D1%8C%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82%D1%8B%D1%85%20%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%20%D0%B8%D0%BB%D0%B8%20%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C,%D0%B1%D0%B0%D0%B7%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B2%D0%BD%D1%83%D1%82%D1%80%D0%B5%D0%BD%D0%BD%D0%B5%D0%B9%20%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D1%8B%20%D0%B8%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B8)
-
-7. Пожалуйста, человечек который писал ответ на первый вопрос, добавь источники, заранее спасибо ❤
+7. [📃Модель взаимодействия открытых систем OSI.](http://daxnow.narod.ru/index/0-9)
+8. [📃Эталонная модель взаимосвязи открытых систем (модель OSI).](http://elib.kstu.kz/fulltext/books/2016/TSS/Alimov%20i%20dr%201/Teory/12.1.html)
 
 
 **ИСТОЧНИКИ**
