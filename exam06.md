@@ -216,4 +216,4 @@ $("#test").hide() - скрывает элемент с id="test".
 2. [📃 Научно-популярная или техническая статья (Википедия)](https://en.wikipedia.org/wiki/JQuery);
 3. [💬 Чье-то мнение (хабр...)](https://habr.com/ru/company/cloud_mts/blog/485394/);
 4. [💬 Чье-то мнение (vc.ru...)](https://vc.ru/u/808149-bezlimit-v-dom/271398-kak-poyavilsya-internet).
-
+5. [📃 Научно-популярная или техническая статья](https://www.tadviser.ru/index.php/Статья:Четвертая_промышленная_революция_(Industry_Индустрия_4.0))
