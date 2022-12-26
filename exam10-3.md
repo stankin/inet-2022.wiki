@@ -110,5 +110,5 @@
 3. [Wiki Сетевое оборудование](https://ru.wikipedia.org/wiki/Сетевое_оборудование)
 4. <a href="https://ru.wikipedia.org/wiki/Данные">Wiki Данные</a>
 5. [Wiki Программа](https://ru.wikipedia.org/wiki/Компьютерная_программа)
-6. [💬 Чье-то мнение (хабр...)]()
+6. [💬 Статья на хабре про алгоритмы](https://habr.com/ru/post/504008/)
 7. [💻 Веб-приложение]()
