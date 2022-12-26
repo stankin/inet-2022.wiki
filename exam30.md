@@ -258,5 +258,4 @@ _Ext.get("navbar").removeAllListeners();_.
 2. 📃 [Понятие «компетенция» и ее значение в современном образовании](https://nsportal.ru/shkola/raznoe/library/2017/11/29/ponyatie-kompetentsiya-i-ee-znachenie-v-sovremennom-obrazovanii)
 3. 📃 [Технологии дистанционного обучения и оценки персонала.](https://studref.com/629239/menedzhment/osobennosti_distantsionnogo_obucheniya_personala) 
 4. 📃 [Оценка эффективности обучения.](https://studme.org/1469072626204/menedzhment/osobennosti_distantsionnogo_obucheniya)
-5. 📃 [HTML 5, CSS 3 и Web 2.0. Разработка современных Web-сайтов.]
-(СПб.: БХВ-Петербург, 2011. — 416 с.: ил. — (Профессиональное программирование) ISBN 978-5-9775-0596-3)
+5. 📃 [HTML 5, CSS 3 и Web 2.0. Разработка современных Web-сайтов.](СПб.: БХВ-Петербург, 2011. — 416 с.: ил. — (Профессиональное программирование) ISBN 978-5-9775-0596-3)
