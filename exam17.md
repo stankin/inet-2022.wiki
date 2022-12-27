@@ -168,7 +168,7 @@ _**Модель OSI**_ — это модель, позволяющая разн�
 7. [📃Модель взаимодействия открытых систем OSI.](http://daxnow.narod.ru/index/0-9)
 8. [📃Эталонная модель взаимосвязи открытых систем (модель OSI).](http://elib.kstu.kz/fulltext/books/2016/TSS/Alimov%20i%20dr%201/Teory/12.1.html)
 9. [📃Открытая сетевая модель OSI.](https://timeweb.cloud/blog/otkrytaya-setevaya-model-osi)
-10. [📃Advantages and Disadvantages of the OSI Model.(https://www.tutorialspoint.com/Advantages-and-Disadvantages-of-the-OSI-Model)]
+10. [📃Advantages and Disadvantages of the OSI Model.](https://www.tutorialspoint.com/Advantages-and-Disadvantages-of-the-OSI-Model)
 
 
 **ИСТОЧНИКИ**
