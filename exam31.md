@@ -182,4 +182,4 @@ RDD работают путём разделения данных на неск�
 5. [📃 Техническая статья от онлайн-школы SkillFactory](https://blog.skillfactory.ru/glossary/spark/)
 6. [📃 Техническая статья от ЯндексПрактикума](https://practicum.yandex.ru/blog/chto-takoe-big-data/)
 7. [📃 Техническая статья Основные положения интероперабельности](https://dokipedia.ru/print/5169367)
-8. [📃 Техническая статья от Systems Engineering Thinking Wiki(http://sewiki.ru/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5)
+8. [📃 Техническая статья от Systems Engineering Thinking Wiki](http://sewiki.ru/%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%B5_%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5)
