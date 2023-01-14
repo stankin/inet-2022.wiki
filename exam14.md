@@ -260,6 +260,7 @@ TDD задает следующий порядок этапов программ
 4. [💬 Что такое облачные вычисления. Обзор|Yandex Cloud](https://cloud.yandex.ru/blog/posts/2022/04/cloud-computing)
 5. [💬 Сравнение IaaS, PaaS и SaaS](https://www.reg.ru/blog/sravnenie-iaas-paas-saas/)
 6. [📑 НОУ ИНТУИТ | Лекция | Современные технологии тестирования](https://intuit.ru/studies/courses/955/285/lecture/7170)
+7. [📑 Облачные вычисления](https://www.tadviser.ru/index.php/)
 
 ИСТОЧНИКИ
 
@@ -268,3 +269,4 @@ TDD задает следующий порядок этапов программ
 3. [🎦 Видео-ролик](https://github.com/stankin/inet-2022/wiki/exam14)
 4. [💻 Веб-приложение](https://github.com/stankin/inet-2022/wiki/exam14)
 5. [💬 Чье-то мнение (хабр...)](https://github.com/stankin/inet-2022/wiki/exam14)
+6. [📑 TDD - разработка через тестирование](https://web-creator.ru/articles/about_tdd)
