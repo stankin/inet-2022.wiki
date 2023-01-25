@@ -3,7 +3,7 @@
 
 #### **2. Использование сервис-ориентированных технологий (SOA) при разработке веб-приложений для мобильных устройств.**
 
-[◀️](https://github.com/stankin/inet-2022/wiki/exam03) Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры [▶️](https://github.com/stankin/inet-2022/wiki/exam05)
+[◀️](https://github.com/stankin/inet-2022/wiki/exam28) Реферат к вопросам экзамена по дисциплине [Интернет-технологии](https://github.com/stankin/inet-2022/wiki/exams) 1 курса магистратуры [▶️](https://github.com/stankin/inet-2022/wiki/exam05)
 
 Выполнили: Курочкин Олег ИДМ-22-01, Гогаев Тамерлан ИДМ-22-03, Мельникова Полина ИДМ-22-04.
 
