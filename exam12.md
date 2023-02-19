@@ -172,6 +172,6 @@ Podman — бесплатный сервис для контейнеризаци
   8. [📃Способы подключения к интернету](https://docs.google.com/document/preview?hgd=1&id=1bnN5l5VrZFHMLYHKxr0Jeo7jEerMrDHolnPktrH3lm4)
   9. [📃Стартапы для веб-программирования 2022](https://ru.hexlet.io/)
   10. [📑Introduction to WebSockets on HTML5 Rocks](https://www.html5rocks.com/en/tutorials/websockets/basics/)
-  11.[📑WebAssembly: что и как](https://habr.com/ru/post/475778/)
-  12.[📑Snowpack: высокопроизводительный инструмент для сборки внешнего интерфейса](https://bestprogrammer.ru/programmirovanie-i-razrabotka/snowpack-vysokoproizvoditelnyj-instrument-dlya-sborki-vneshnego-interfejsa)
+  11. [📑WebAssembly: что и как](https://habr.com/ru/post/475778/)
+  12. [📑Snowpack: высокопроизводительный инструмент для сборки внешнего интерфейса](https://bestprogrammer.ru/programmirovanie-i-razrabotka/snowpack-vysokoproizvoditelnyj-instrument-dlya-sborki-vneshnego-interfejsa)
   13. [📑Почему стоит использовать Svelte для своих веб-проектов](https://habr.com/ru/company/vdsina/blog/496094/)
