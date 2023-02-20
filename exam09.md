@@ -318,5 +318,5 @@ Layout может быть глобальный, когда требуется �
  * [💬 Реализация MVC паттерна](https://habr.com/ru/post/150267/);
 7. [📃 Научно-популярная или техническая статья](https://cde.osu.ru/demoversion/course157/text/1.5.html)
 8. [📃 Основы CSS](https://developer.mozilla.org/ru/docs/Learn/Getting_started_with_the_web/CSS_basics)
-9. [ГОСТ 34.003-90 Автоматизированные системы](https://www.clientprav.ru/upload/iblock/f55/f55049d8218a5980f29b1dceeaff8bf7.pdf);
+9. [📃ГОСТ 34.003-90 Автоматизированные системы](https://www.clientprav.ru/upload/iblock/f55/f55049d8218a5980f29b1dceeaff8bf7.pdf);
 ***
